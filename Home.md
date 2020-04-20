@@ -1,1 +1,1 @@
-Welcome to the Tutorial_Jupyter wiki!
+Welcome to the Tutorial_Jupyter wiki!^[footnote]
